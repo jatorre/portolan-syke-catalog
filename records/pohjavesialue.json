@@ -1,0 +1,97 @@
+{
+  "id": "pohjavesialue",
+  "type": "Feature",
+  "conformsTo": [
+    "http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/record-core"
+  ],
+  "time": null,
+  "bbox": [
+    24.15,
+    60.08,
+    24.8,
+    60.4
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          24.15,
+          60.08
+        ],
+        [
+          24.8,
+          60.08
+        ],
+        [
+          24.8,
+          60.4
+        ],
+        [
+          24.15,
+          60.4
+        ],
+        [
+          24.15,
+          60.08
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "type": "dataset",
+    "title": "Classified groundwater areas",
+    "description": "SYKE classified groundwater areas (VHS2022).",
+    "keywords": [
+      "groundwater",
+      "aquifer",
+      "water supply",
+      "environment"
+    ],
+    "contacts": [
+      {
+        "name": "Finnish Environment Institute (SYKE)",
+        "roles": [
+          "provider"
+        ]
+      }
+    ],
+    "license": "CC-BY-4.0",
+    "themes": [
+      {
+        "scheme": "https://opensemanticinterchange.org",
+        "concepts": [
+          {
+            "id": "distance to classified groundwater areas"
+          }
+        ]
+      }
+    ],
+    "portolan:iceberg_endpoint": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog",
+    "portolan:iceberg_table": "v2.groundwater"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/records/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/records/pohjavesialue.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/data/v2/groundwater/metadata/v1.metadata.json",
+      "type": "application/vnd.apache.iceberg+json",
+      "title": "Apache Iceberg table v2.groundwater — iceberg_scan() or ATTACH the catalog endpoint"
+    },
+    {
+      "rel": "item",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/data/v3/groundwater/metadata/v1.metadata.json",
+      "type": "application/vnd.apache.iceberg+json",
+      "title": "Apache Iceberg table v3.groundwater — iceberg_scan() or ATTACH the catalog endpoint"
+    }
+  ]
+}

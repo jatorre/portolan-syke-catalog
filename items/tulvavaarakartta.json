@@ -1,0 +1,100 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "id": "tulvavaarakartta",
+  "bbox": [
+    24.15,
+    60.08,
+    24.8,
+    60.4
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          24.15,
+          60.08
+        ],
+        [
+          24.8,
+          60.08
+        ],
+        [
+          24.8,
+          60.4
+        ],
+        [
+          24.15,
+          60.4
+        ],
+        [
+          24.15,
+          60.08
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "title": "Flood-hazard zones",
+    "description": "SYKE flood inundation zones by return period.",
+    "keywords": [
+      "flood risk",
+      "flood hazard"
+    ],
+    "crs": "OGC:CRS84",
+    "materialized": true,
+    "provider": "Finnish Environment Institute (SYKE)",
+    "license": "CC-BY-4.0",
+    "datetime": null,
+    "semantics": {
+      "spec": "Open Semantic Interchange",
+      "label": "Flood-hazard zones",
+      "describes": "SYKE flood inundation zones by return period.",
+      "answers": "flood risk",
+      "unit": "metres / return period"
+    }
+  },
+  "assets": {
+    "data": {
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/data/v2/flood_hazard/metadata/v1.metadata.json",
+      "type": "application/vnd.apache.iceberg+json",
+      "roles": [
+        "data"
+      ],
+      "title": "Apache Iceberg table v2.flood_hazard — iceberg_scan() or ATTACH the catalog endpoint",
+      "portolan:access": "iceberg_scan",
+      "portolan:iceberg_table": "v2.flood_hazard",
+      "portolan:iceberg_endpoint": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog"
+    },
+    "data_native": {
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/data/v3/flood_hazard/metadata/v1.metadata.json",
+      "type": "application/vnd.apache.iceberg+json",
+      "roles": [
+        "data"
+      ],
+      "title": "Apache Iceberg table v3.flood_hazard — iceberg_scan() or ATTACH the catalog endpoint",
+      "portolan:access": "iceberg_scan",
+      "portolan:iceberg_table": "v3.flood_hazard",
+      "portolan:iceberg_endpoint": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/records/tulvavaarakartta.json",
+      "type": "application/geo+json",
+      "title": "Same record as OGC API - Records"
+    }
+  ]
+}
