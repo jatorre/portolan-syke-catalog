@@ -1,6 +1,6 @@
 # 🇫🇮 Finnish Environment Institute (SYKE) — Portolan catalog
 
-A Portolan spatial-data catalog from **Finnish Environment Institute (SYKE)**: git-sourced metadata, published to object storage as a **static Apache Iceberg REST catalog** + STAC + OGC API - Records + direct download — readable with no server.
+A git-backed Portolan spatial-data catalog from **Finnish Environment Institute (SYKE)**: git-sourced STAC metadata, published to object storage as a **static Apache Iceberg REST catalog** + STAC + direct GeoParquet download — readable with no server.
 
 **Catalog endpoint (Iceberg REST):** `https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog`
 
@@ -18,13 +18,13 @@ A Portolan spatial-data catalog from **Finnish Environment Institute (SYKE)**: g
 ```sql
 INSTALL iceberg; LOAD iceberg; INSTALL httpfs; LOAD httpfs;
 ATTACH 'cat' (TYPE iceberg, ENDPOINT 'https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog', AUTHORIZATION_TYPE 'none');
-SELECT * FROM cat.v2.natura2000 LIMIT 10;
+SELECT * FROM cat.v3.natura2000 LIMIT 10;
 ```
 
-**Discover:** [`catalog.json`](catalog.json) (STAC) · [`records/catalog.json`](records/catalog.json) (OGC API - Records) · [`index.html`](https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/index.html) (human view). Direct GeoParquet download links are in the explorer.
+**Discover:** [`catalog.json`](catalog.json) (root STAC Catalog) → each [`<id>/collection.json`](tulvavaarakartta/collection.json) (STAC Collection, carrying the Iceberg + git extensions). Each collection ships a direct GeoParquet asset and an `iceberg` asset for the live `v3.<table>` table.
 
 ## Contributing
-Fix or extend the catalog with a **pull request** (edit `portolan.config.json` / `datasets/<id>.json` / the Iceberg metadata, then run `tools/generate_stac.py` + `tools/validate.py`); a merge republishes to the bucket. Data bytes live on the bucket, never in git. See [`AGENTS.md`](AGENTS.md) for the agent-facing guide and the opt-in usage-report channel.
+Fix or extend the catalog with a **pull request** editing `catalog.json` or `<id>/collection.json` (see each collection's `git:edit_url`). Data bytes live on the bucket, never in git. See [`AGENTS.md`](AGENTS.md) for the agent-facing guide.
 
 ## License
 Data: **CC-BY-4.0** (© Finnish Environment Institute (SYKE)). Tooling: Apache-2.0. See [`LICENSE`](LICENSE).

@@ -1,0 +1,22 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-06-04T08:28:04.138613Z",
+      "breaking": false,
+      "assets": {
+        "pohjavesialue.parquet": {
+          "sha256": "3d947c51c114669ddd35f8da3343e5fbe3998f948d93841db2c7c6ca1a515918",
+          "size_bytes": 29574,
+          "href": "pohjavesialue/pohjavesialue.parquet",
+          "mtime": 1780561662.1092818
+        }
+      },
+      "changes": [
+        "pohjavesialue.parquet"
+      ]
+    }
+  ]
+}

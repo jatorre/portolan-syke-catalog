@@ -1,73 +1,52 @@
 {
   "type": "Catalog",
-  "stac_version": "1.0.0",
   "id": "syke",
-  "title": "🇫🇮 Finnish Environment Institute (SYKE) (Portolan catalog)",
-  "description": "A Portolan catalog: git-sourced STAC + Apache Iceberg metadata, published to object storage as a static Iceberg REST catalog (ATTACH) + STAC + OGC API - Records + direct download. Data from Finnish Environment Institute (SYKE).",
-  "portolan:catalog_type": "iceberg-rest-static",
-  "portolan:iceberg_endpoint": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog",
-  "portolan:datasets": 3,
-  "portolan:contributions": {
-    "via": "github",
-    "repo": "https://github.com/jatorre/portolan-syke-catalog",
-    "issues_url": "https://github.com/jatorre/portolan-syke-catalog/issues",
-    "accepts": [
-      "issue",
-      "pull_request"
-    ]
-  },
+  "stac_version": "1.1.0",
+  "description": "Official environmental data published as a git-backed Portolan catalog.",
   "links": [
     {
       "rel": "root",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/catalog.json",
-      "type": "application/json"
-    },
-    {
-      "rel": "self",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/catalog.json",
-      "type": "application/json"
-    },
-    {
-      "rel": "alternate",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/records/catalog.json",
+      "href": "./catalog.json",
       "type": "application/json",
-      "title": "Same catalogue as OGC API - Records"
+      "title": "Finnish Environment Institute (SYKE)"
     },
     {
-      "rel": "feedback",
+      "rel": "child",
+      "href": "./tulvavaarakartta/collection.json"
+    },
+    {
+      "rel": "child",
+      "href": "./natura2000/collection.json"
+    },
+    {
+      "rel": "child",
+      "href": "./pohjavesialue/collection.json"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/jatorre/portolan-syke-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
       "href": "https://github.com/jatorre/portolan-syke-catalog/issues",
       "type": "text/html",
-      "title": "Report issues or contribute data"
+      "title": "Report issues / request data"
     },
     {
-      "rel": "item",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/items/natura2000.json",
-      "type": "application/geo+json",
-      "title": "Natura 2000 sites"
-    },
-    {
-      "rel": "item",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/items/pohjavesialue.json",
-      "type": "application/geo+json",
-      "title": "Classified groundwater areas"
-    },
-    {
-      "rel": "item",
-      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/items/tulvavaarakartta.json",
-      "type": "application/geo+json",
-      "title": "Flood-hazard zones"
+      "rel": "monitor",
+      "href": "https://github.com/jatorre/portolan-syke-catalog/commits/main.atom",
+      "type": "application/atom+xml",
+      "title": "Change feed"
     }
   ],
-  "extent": {
-    "spatial": {
-      "bbox": [
-        [
-          24.15,
-          60.08,
-          24.8,
-          60.4
-        ]
-      ]
-    }
-  }
+  "title": "Finnish Environment Institute (SYKE)",
+  "stac_extensions": [
+    "https://portolan-sdi.github.io/git-backed-catalog/v1.0.0/schema.json"
+  ],
+  "git:repository": "https://github.com/jatorre/portolan-syke-catalog",
+  "git:ref": "main",
+  "git:provider": "github",
+  "git:sovereign": false
 }

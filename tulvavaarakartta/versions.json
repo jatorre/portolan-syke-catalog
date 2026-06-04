@@ -1,0 +1,22 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-06-04T08:28:02.978923Z",
+      "breaking": false,
+      "assets": {
+        "tulvavaarakartta.parquet": {
+          "sha256": "260bc37ffca66bff10620213518f243d63bd0d3a78959f3d90691715e3903717",
+          "size_bytes": 18914,
+          "href": "tulvavaarakartta/tulvavaarakartta.parquet",
+          "mtime": 1780561661.6000628
+        }
+      },
+      "changes": [
+        "tulvavaarakartta.parquet"
+      ]
+    }
+  ]
+}

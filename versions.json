@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "syke",
+  "created": "2026-06-04T08:27:53.810434+00:00",
+  "collections": {
+    "tulvavaarakartta": {
+      "current_version": "1.0.0",
+      "updated": "2026-06-04T08:28:02.979311+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 18914
+    },
+    "natura2000": {
+      "current_version": "1.0.0",
+      "updated": "2026-06-04T08:28:03.568615+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 128381
+    },
+    "pohjavesialue": {
+      "current_version": "1.0.0",
+      "updated": "2026-06-04T08:28:04.138900+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 29574
+    }
+  },
+  "updated": "2026-06-04T08:28:04.138900+00:00"
+}

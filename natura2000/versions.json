@@ -1,0 +1,22 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-06-04T08:28:03.568343Z",
+      "breaking": false,
+      "assets": {
+        "natura2000.parquet": {
+          "sha256": "d968234e0194bc418c6f2a60188c4d1e0b3014a211f3bb83c067d60a4ea403f4",
+          "size_bytes": 128381,
+          "href": "natura2000/natura2000.parquet",
+          "mtime": 1780561661.811479
+        }
+      },
+      "changes": [
+        "natura2000.parquet"
+      ]
+    }
+  ]
+}

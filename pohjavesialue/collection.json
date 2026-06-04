@@ -1,0 +1,170 @@
+{
+  "type": "Collection",
+  "id": "pohjavesialue",
+  "stac_version": "1.1.0",
+  "description": "SYKE classified groundwater areas (VHS2022).",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.syke.fi/",
+      "type": "text/html",
+      "title": "Finnish Environment Institute (SYKE) (source)"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://portolan-sdi.github.io/stac-iceberg-extension/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "MultiPolygon",
+  "geoparquet:feature_count": 46,
+  "table:row_count": 46,
+  "table:primary_geometry": "geom",
+  "table:columns": [
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "objectid",
+      "type": "int32"
+    },
+    {
+      "name": "po_pohjavesialue_id",
+      "type": "int32"
+    },
+    {
+      "name": "pvalueeutunnus",
+      "type": "string"
+    },
+    {
+      "name": "pvaluetunnus",
+      "type": "string"
+    },
+    {
+      "name": "pvaluenimi",
+      "type": "string"
+    },
+    {
+      "name": "pvalueluokka",
+      "type": "string"
+    },
+    {
+      "name": "vhatunnus",
+      "type": "string"
+    },
+    {
+      "name": "vhatunnusnro",
+      "type": "string"
+    },
+    {
+      "name": "vesienhoitoalue",
+      "type": "string"
+    },
+    {
+      "name": "palapvaluepovet_km2",
+      "type": "double"
+    },
+    {
+      "name": "kunta",
+      "type": "string"
+    },
+    {
+      "name": "tilamaara",
+      "type": "string"
+    },
+    {
+      "name": "tilakemia",
+      "type": "string"
+    },
+    {
+      "name": "riskikemia",
+      "type": "string"
+    },
+    {
+      "name": "riskimaara",
+      "type": "string"
+    },
+    {
+      "name": "riskiarvio",
+      "type": "string"
+    },
+    {
+      "name": "tilamaaralkemialriskiarvio",
+      "type": "string"
+    },
+    {
+      "name": "elynimi",
+      "type": "string"
+    },
+    {
+      "name": "muutospvm",
+      "type": "string"
+    },
+    {
+      "name": "area_m2",
+      "type": "double"
+    },
+    {
+      "name": "perimeter_m",
+      "type": "double"
+    },
+    {
+      "name": "geom",
+      "type": "binary"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          24.06848903,
+          60.0523785,
+          24.7705406,
+          60.41406941
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "pohjavesialue": {
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/pohjavesialue/pohjavesialue.parquet",
+      "type": "application/x-parquet",
+      "roles": [
+        "data"
+      ]
+    },
+    "iceberg": {
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/data/v3/groundwater",
+      "type": "application/x-iceberg",
+      "roles": [
+        "data"
+      ],
+      "title": "Apache Iceberg table v3.groundwater — iceberg_scan() or ATTACH the catalog_uri"
+    }
+  },
+  "title": "Classified groundwater areas",
+  "iceberg:catalog_type": "rest",
+  "iceberg:catalog_uri": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog",
+  "iceberg:table_id": "v3.groundwater",
+  "iceberg:current_snapshot_id": 1780392387241,
+  "git:edit_url": "https://github.com/jatorre/portolan-syke-catalog/edit/main/pohjavesialue/collection.json"
+}

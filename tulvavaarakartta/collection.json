@@ -1,0 +1,100 @@
+{
+  "type": "Collection",
+  "id": "tulvavaarakartta",
+  "stac_version": "1.1.0",
+  "description": "SYKE flood inundation zones by return period.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Finnish Environment Institute (SYKE)"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Finnish Environment Institute (SYKE)"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.syke.fi/",
+      "type": "text/html",
+      "title": "Finnish Environment Institute (SYKE) (source)"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://portolan-sdi.github.io/stac-iceberg-extension/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "MultiPolygon",
+  "geoparquet:feature_count": 72,
+  "table:row_count": 72,
+  "table:primary_geometry": "geom",
+  "table:columns": [
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "tulvasuojtoistuvuus",
+      "type": "int32"
+    },
+    {
+      "name": "perimeter_m",
+      "type": "double"
+    },
+    {
+      "name": "area_m2",
+      "type": "double"
+    },
+    {
+      "name": "geom",
+      "type": "binary"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          24.62798825,
+          60.14509192,
+          24.81342107,
+          60.17641202
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "assets": {
+    "tulvavaarakartta": {
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/tulvavaarakartta/tulvavaarakartta.parquet",
+      "type": "application/x-parquet",
+      "roles": [
+        "data"
+      ]
+    },
+    "iceberg": {
+      "href": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog/data/v3/flood_hazard",
+      "type": "application/x-iceberg",
+      "roles": [
+        "data"
+      ],
+      "title": "Apache Iceberg table v3.flood_hazard — iceberg_scan() or ATTACH the catalog_uri"
+    }
+  },
+  "title": "Flood-hazard zones",
+  "iceberg:catalog_type": "rest",
+  "iceberg:catalog_uri": "https://8et4c.upcloudobjects.com/carto-ogc-connect-helsinki/repo/portolan-syke-catalog",
+  "iceberg:table_id": "v3.flood_hazard",
+  "iceberg:current_snapshot_id": 1780392386686,
+  "git:edit_url": "https://github.com/jatorre/portolan-syke-catalog/edit/main/tulvavaarakartta/collection.json"
+}
